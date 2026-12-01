@@ -4,7 +4,8 @@ window.WEDDING = {
   "audio": "audio/bride.mp3",
   "event": {
     "countdownTo": "2027-02-11T17:26:00+05:30",
-    "mapQuery": "Adarsha Pally, Banarhat, Jalpaiguri, West Bengal 735202"
+    "mapQuery": "Adarsha Pally, Banarhat, Jalpaiguri, West Bengal 735202",
+    "mapLink": "https://maps.app.goo.gl/8FenZH4i6hQHwVBt8"
   },
   "text": {
     "bn": {
